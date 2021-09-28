@@ -1,0 +1,1 @@
+To add a command, add an if statement to Core/CoreOS.cs, then the argument inputs, and actions.
